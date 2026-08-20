@@ -1,0 +1,341 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gonzalo Estrella — Projects</title>
+  <meta name="description" content="Gonzalo Estrella — full-stack developer. Selected projects: SmashPoint, SmashReplay, Inbox Triage, Claude Code ↔ Telegram Bridge, Better Lingo, Yumi, and prediction-market arbitrage studies.">
+  <meta property="og:title" content="Gonzalo Estrella — Projects">
+  <meta property="og:description" content="Full-stack developer. Selected projects with screenshots.">
+  <meta property="og:image" content="screenshots/smashpoint-landing.png">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8F%93%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+  <script>
+    // Apply a saved theme before first paint to avoid a flash.
+    (function () { var t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; })();
+  </script>
+</head>
+<body>
+
+<nav class="topbar" aria-label="Site">
+  <div class="wrap">
+    <a class="brand" href="#top">Gonzalo Estrella</a>
+    <div class="topnav">
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+      <button class="theme-toggle" type="button" aria-label="Toggle dark mode" title="Toggle theme">
+        <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+        <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<header class="hero wrap" id="top">
+  <h1>Gonzalo Estrella</h1>
+  <p class="role">Full-stack developer — Python · TypeScript · Flutter</p>
+  <!-- EDIT ME: bio. Keep it to two or three sentences. -->
+  <p class="bio">
+    I build products end to end: FastAPI and PostgreSQL backends, Next.js and Flutter frontends,
+    and the tooling around them — from a tournament platform for Peru's table-tennis federation
+    to a computer-vision match-replay pipeline and live market-data research. Below are the
+    projects I've shipped or am actively building, with real screenshots.
+  </p>
+  <div class="links">
+    <a class="pill" href="https://github.com/GEstrellaS" rel="me noopener" target="_blank">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2.2c-3.3.7-4-1.4-4-1.4-.6-1.4-1.4-1.8-1.4-1.8-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1.1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.8-1.6-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0c2.3-1.5 3.3-1.2 3.3-1.2.7 1.7.3 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .5z"/></svg>
+      github.com/GEstrellaS
+    </a>
+    <!-- EDIT ME: contact email (remove if you'd rather not publish one). -->
+    <a class="pill" href="mailto:chatomaigs@gmail.com">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+      Email
+    </a>
+  </div>
+  <div class="stack" aria-label="Main technologies">
+    <span class="chip">Python</span><span class="chip">FastAPI</span><span class="chip">SQLAlchemy</span><span class="chip">PostgreSQL</span>
+    <span class="chip">TypeScript</span><span class="chip">Next.js</span><span class="chip">React</span><span class="chip">Tailwind</span>
+    <span class="chip">Flutter</span><span class="chip">OpenCV</span><span class="chip">Docker</span><span class="chip">Playwright</span>
+  </div>
+</header>
+
+<main class="wrap" id="projects">
+  <div class="section-head">
+    <h2>Projects</h2>
+    <p>Click any screenshot to enlarge · all repos are private, happy to walk through the code</p>
+  </div>
+
+  <div class="projects">
+
+    <!-- ───────────────── SmashPoint ───────────────── -->
+    <article class="card" id="smashpoint">
+      <div class="media" data-gallery="SmashPoint">
+        <figure class="shot" tabindex="0" data-full="screenshots/smashpoint-landing.png" data-caption="SmashPoint — public 2026 calendar (national / international tabs)">
+          <img src="screenshots/smashpoint-landing.png" alt="SmashPoint landing page: 2026 tournament calendar grouped by month" loading="lazy" width="1440" height="900">
+          <span class="tag">Landing · calendar</span>
+        </figure>
+        <div class="thumbs">
+          <figure class="shot" tabindex="0" data-full="screenshots/smashpoint-ranking.png" data-caption="National ranking with per-category selector"><img src="screenshots/smashpoint-ranking.png" alt="National ranking table" loading="lazy" width="1440" height="900"><span class="tag">Ranking</span></figure>
+          <figure class="shot" tabindex="0" data-full="screenshots/smashpoint-tournament.png" data-caption="Public tournament page: dates, categories, fees, capacity"><img src="screenshots/smashpoint-tournament.png" alt="Tournament detail page with categories and costs" loading="lazy" width="1440" height="900"><span class="tag">Tournament</span></figure>
+          <figure class="shot" tabindex="0" data-full="screenshots/smashpoint-organizer.png" data-caption="Organizer dashboard: own tournaments, participants, referees, matches"><img src="screenshots/smashpoint-organizer.png" alt="Organizer dashboard listing tournaments" loading="lazy" width="1440" height="900"><span class="tag">Organizer</span></figure>
+          <figure class="shot" tabindex="0" data-full="screenshots/smashpoint-admin.png" data-caption="Federation admin: club and referee invitations, proposals, international events"><img src="screenshots/smashpoint-admin.png" alt="Admin panel with invitation tabs" loading="lazy" width="1440" height="900"><span class="tag">Admin</span></figure>
+        </div>
+      </div>
+      <div class="body">
+        <header>
+          <span class="kicker">Web platform · 2026</span>
+          <h3>SmashPoint</h3>
+          <p class="pitch">Tournament platform for the Peruvian Table Tennis Federation — organizers publish tournaments, players register, the federation approves and ranks.</p>
+        </header>
+        <div class="chips">
+          <span class="chip">Next.js 16</span><span class="chip">React 19</span><span class="chip">TypeScript</span><span class="chip">Tailwind 4</span><span class="chip">TanStack Query</span><span class="chip">Zod</span>
+          <span class="chip">FastAPI</span><span class="chip">SQLAlchemy</span><span class="chip">Alembic</span><span class="chip">PostgreSQL</span><span class="chip">pytest</span><span class="chip">Vitest</span>
+        </div>
+        <ul class="bullets">
+          <li><strong>Five roles</strong> (visitor, player, organizer, referee, admin) with invitation-only onboarding; players only see tournaments they're eligible for — age-at-year-end and gender rules enforced per category, server-side.</li>
+          <li><strong>Hardened auth:</strong> 15-minute in-memory access JWTs + rotating httpOnly refresh tokens with family-based theft detection, row-locked consumption, two-layer rate limiting and fail-fast production config.</li>
+          <li>Standalone REST API with a contract test pinning the anonymous surface (no personal data in public payloads); 238 backend tests, 26 frontend test files.</li>
+        </ul>
+        <div class="meta"><span>Private repo</span><span>Demo data: 626 players seeded from the 2026 national ranking</span></div>
+      </div>
+    </article>
+
+    <!-- ───────────────── SmashReplay ───────────────── -->
+    <article class="card" id="smashreplay">
+      <div class="media" data-gallery="SmashReplay">
+        <figure class="shot" tabindex="0" data-full="screenshots/smashreplay-review.png" data-caption="Review: rallies the CV pipeline found, on a timeline you can trim, add to, or delete from">
+          <img src="screenshots/smashreplay-review.png" alt="SmashReplay review page: match video with a timeline of 12 detected rallies" loading="lazy" width="1440" height="900">
+          <span class="tag">Review · rally timeline</span>
+        </figure>
+        <div class="thumbs">
+          <figure class="shot" tabindex="0" data-full="screenshots/smashreplay-calibrate.png" data-caption="Calibration: drag the four table corners onto the first frame — nothing runs without a human-confirmed table"><img src="screenshots/smashreplay-calibrate.png" alt="Calibration screen with four draggable corner handles on the table" loading="lazy" width="1440" height="900"><span class="tag">Calibrate</span></figure>
+          <figure class="shot" tabindex="0" data-full="screenshots/smashreplay-watch.png" data-caption="Watch: players jump between rallies or play them all back to back"><img src="screenshots/smashreplay-watch.png" alt="Watch page with rally list and prev/next controls" loading="lazy" width="1440" height="900"><span class="tag">Watch</span></figure>
+          <figure class="shot" tabindex="0" data-full="screenshots/smashreplay-home.png" data-caption="Upload: drop an mp4, track processing status"><img src="screenshots/smashreplay-home.png" alt="Upload page with drop zone and video list" loading="lazy" width="1440" height="900"><span class="tag">Upload</span></figure>
+        </div>
+      </div>
+      <div class="body">
+        <header>
+          <span class="kicker">Computer vision · 2026</span>
+          <h3>SmashReplay</h3>
+          <p class="pitch">Upload a table-tennis match recording, place the table's corners once, and a CV pipeline cuts the video into points so players can replay every rally.</p>
+        </header>
+        <div class="chips">
+          <span class="chip">FastAPI</span><span class="chip">OpenCV</span><span class="chip">NumPy</span><span class="chip">PyAV</span><span class="chip">background worker</span>
+          <span class="chip">React</span><span class="chip">Vite</span><span class="chip">TypeScript</span><span class="chip">PostgreSQL</span><span class="chip">Alembic</span>
+        </div>
+        <ul class="bullets">
+          <li><strong>Human-in-the-loop by design:</strong> the pipeline never starts without corners a person confirmed; an auto-detected seed just positions the handles.</li>
+          <li>Worker pipeline decodes frames, detects and tracks the ball relative to the table, finds rally onsets and writes segments; a debug view exposes tracking and detections per frame.</li>
+          <li>Review UI to trim, add or delete rallies before publishing; shares JWT auth with SmashPoint so it can converge into the main API later.</li>
+        </ul>
+        <div class="meta"><span>Private repo</span><span>Standalone service, SmashPoint-compatible stack</span></div>
+      </div>
+    </article>
+
+    <!-- ───────────────── Inbox Triage ───────────────── -->
+    <article class="card" id="inbox-triage">
+      <div class="media" data-gallery="Inbox Triage">
+        <figure class="shot" tabindex="0" data-full="screenshots/inboxtriage-queue.png" data-caption="One merged queue across accounts; each card shows the account, Claude's priority and a one-line summary (sample content)">
+          <img src="screenshots/inboxtriage-queue.png" alt="Inbox Triage queue: a single email card with priority, summary and reply/archive actions" loading="lazy" width="1440" height="900">
+          <span class="tag">Queue</span>
+        </figure>
+      </div>
+      <div class="body">
+        <header>
+          <span class="kicker">Personal tool · 2026</span>
+          <h3>Inbox Triage</h3>
+          <p class="pitch">Gmail triage across several accounts: unread Primary mail is ranked and summarized by Claude and served one thread at a time — mark seen, archive, or reply with an edited draft.</p>
+        </header>
+        <div class="chips">
+          <span class="chip">TypeScript</span><span class="chip">Next.js</span><span class="chip">pnpm monorepo</span><span class="chip">Gmail API</span><span class="chip">Google Pub/Sub</span><span class="chip">Claude API</span><span class="chip">PostgreSQL</span><span class="chip">Vitest</span>
+        </div>
+        <ul class="bullets">
+          <li>Worker backfills each account and subscribes to Gmail push notifications via a Pub/Sub pull subscription — no public endpoint needed.</li>
+          <li>Replies are drafted by Claude, edited by you, and sent only on click — always from the account that received the email.</li>
+          <li>Unit suite runs fully mocked; real-network checks (OAuth, push delivery, ranking quality) are documented as manual verification steps.</li>
+        </ul>
+        <div class="meta"><span>Private repo</span><span>Screenshot uses sample content</span></div>
+      </div>
+    </article>
+
+    <!-- ───────────────── Telegram bridge ───────────────── -->
+    <article class="card" id="telegram-bridge">
+      <div class="media" data-gallery="Claude Code ↔ Telegram Bridge">
+        <figure class="shot contain" tabindex="0" data-full="screenshots/telegram-bridge.png" data-caption="Illustration of the bot conversation: per-project emoji tags, tappable answers, plan pushes">
+          <img src="screenshots/telegram-bridge.png" alt="Mock of the Telegram bot conversation: turn-finished notices and a multiple-choice question with buttons" loading="lazy" width="390" height="844">
+          <span class="tag">Illustration</span>
+        </figure>
+      </div>
+      <div class="body">
+        <header>
+          <span class="kicker">Developer tooling · 2026</span>
+          <h3>Claude Code ↔ Telegram Bridge</h3>
+          <p class="pitch">Get a Telegram ping when Claude Code finishes a turn and answer its multiple-choice questions from your phone — one stdlib-only Python script driven entirely by hooks.</p>
+        </header>
+        <div class="chips">
+          <span class="chip">Python (stdlib only)</span><span class="chip">Telegram Bot API</span><span class="chip">Claude Code hooks</span><span class="chip">launchd-free</span>
+        </div>
+        <ul class="bullets">
+          <li>No daemon, no tmux: hook entry points (<code>turn-start</code>, <code>notify</code>, <code>ask</code>) do all the work.</li>
+          <li>Several sessions at once: each gets a stable emoji tag, concurrent questions are disambiguated by swipe-reply, and a pool of up to four bots keeps projects apart.</li>
+          <li>Output modes <code>phone</code> / <code>terminal</code> / <code>auto</code>; 134 tests.</li>
+        </ul>
+        <div class="meta"><span>Private repo</span><span>Screenshot is a rendered illustration of the real message format</span></div>
+      </div>
+    </article>
+
+    <!-- ───────────────── Better Lingo ───────────────── -->
+    <article class="card" id="better-lingo">
+      <div class="media" data-gallery="Better Lingo">
+        <figure class="shot" tabindex="0" data-full="screenshots/betterlingo-home.png" data-caption="Home: streak, accuracy, skill bars, placement exam and a daily lesson">
+          <img src="screenshots/betterlingo-home.png" alt="Better Lingo home with streak, accuracy and skill progress bars" loading="lazy" width="1440" height="900">
+          <span class="tag">Home</span>
+        </figure>
+        <div class="thumbs">
+          <figure class="shot" tabindex="0" data-full="screenshots/betterlingo-games.png" data-caption="Game library: Word Cloud, Fast Reading, Synonyms, Conjugations, Skimming… each tagged with a CEFR level and skill mix"><img src="screenshots/betterlingo-games.png" alt="List of language games with CEFR levels" loading="lazy" width="1440" height="900"><span class="tag">Games</span></figure>
+          <figure class="shot" tabindex="0" data-full="screenshots/betterlingo-lesson.png" data-caption="Daily lesson: Fast Reading flashes words at a rising WPM"><img src="screenshots/betterlingo-lesson.png" alt="Fast Reading game showing a single word at 130 wpm" loading="lazy" width="1440" height="900"><span class="tag">Lesson</span></figure>
+        </div>
+      </div>
+      <div class="body">
+        <header>
+          <span class="kicker">Web app · 2026</span>
+          <h3>Better Lingo</h3>
+          <p class="pitch">A language-practice app built from short games: a placement exam sets your level, then daily lessons mix reading, writing, listening and speaking drills.</p>
+        </header>
+        <div class="chips">
+          <span class="chip">Next.js 16</span><span class="chip">React 19</span><span class="chip">TypeScript</span><span class="chip">Tailwind</span><span class="chip">Vitest</span>
+        </div>
+        <ul class="bullets">
+          <li>Each game declares a CEFR floor and a skill weighting, so lessons can target the skill that is lagging.</li>
+          <li>Adaptive pacing — e.g. Fast Reading speeds up on correct answers; wrong picks in Synonyms reveal the definition but only first tries score.</li>
+        </ul>
+        <div class="meta"><span>Private repo</span></div>
+      </div>
+    </article>
+
+    <!-- ───────────────── Yumi ───────────────── -->
+    <article class="card" id="yumi">
+      <div class="media" data-gallery="Yumi">
+        <figure class="shot" tabindex="0" data-full="screenshots/yumi-restaurants.png" data-caption="YumiRestaurants (Flutter, web build): restaurant owner sign-in">
+          <img src="screenshots/yumi-restaurants.png" alt="Yumi Restaurants sign-in screen with a restaurant picker" loading="lazy" width="1280" height="800">
+          <span class="tag">Restaurant app</span>
+        </figure>
+        <div class="thumbs">
+          <figure class="shot" tabindex="0" data-full="screenshots/yumi-api-docs.png" data-caption="YumiBackend: FastAPI service, ~54 endpoints across guest, restaurant, menu, orders, analytics and staff"><img src="screenshots/yumi-api-docs.png" alt="Swagger UI of the Yumi backend" loading="lazy" width="1440" height="900"><span class="tag">Backend API</span></figure>
+        </div>
+      </div>
+      <div class="body">
+        <header>
+          <span class="kicker">Product · 3 repos · 2026</span>
+          <h3>Yumi</h3>
+          <p class="pitch">Social food-gifting platform for Peru: a qualifying purchase earns you a loyalty point and sends a free one — a "yumi" — to a friend, who can claim it or thank you with a tap.</p>
+        </header>
+        <div class="chips">
+          <span class="chip">Python 3.13</span><span class="chip">FastAPI</span><span class="chip">SQLAlchemy</span><span class="chip">PostgreSQL</span><span class="chip">Docker</span>
+          <span class="chip">Flutter</span><span class="chip">Riverpod</span><span class="chip">go_router</span><span class="chip">Dio</span>
+        </div>
+        <ul class="bullets">
+          <li><strong>YumiBackend</strong> — one REST API for both apps: guest auth and profiles, restaurants and menus with modifier groups, orders, promotions, staff, analytics.</li>
+          <li><strong>YumiRestaurants</strong> — owner/staff panel (menu editor, hours, staff, analytics) in Flutter.</li>
+          <li><strong>YumiGuests</strong> — customer app: phone/username auth with secure session persistence, ES/EN i18n, shared design system.</li>
+        </ul>
+        <div class="meta"><span>Private repos (Plasma-Enterprises)</span></div>
+      </div>
+    </article>
+
+    <!-- ───────────────── Arb studies ───────────────── -->
+    <article class="card" id="arb-studies">
+      <div class="media" data-gallery="Prediction-market arbitrage studies">
+        <figure class="shot" tabindex="0" data-full="screenshots/peru-viewer.png" data-caption="Peru 2026 — backtest viewer: P&amp;L by scenario (baseline → all filters), price bands and trade markers">
+          <img src="screenshots/peru-viewer.png" alt="Peru election arbitrage study viewer with profit tiles and a price chart" loading="lazy" width="1440" height="900">
+          <span class="tag">Peru · backtest</span>
+        </figure>
+        <div class="thumbs">
+          <figure class="shot" tabindex="0" data-full="screenshots/brazil-viewer.png" data-caption="Brazil 2026 — live recorder: 5-second order books from both venues, paper trades only, coverage and recorder health"><img src="screenshots/brazil-viewer.png" alt="Brazil live arbitrage study viewer with live summary and bid/ask bands" loading="lazy" width="1440" height="900"><span class="tag">Brazil · live</span></figure>
+        </div>
+      </div>
+      <div class="body">
+        <header>
+          <span class="kicker">Research · 2026</span>
+          <h3>Prediction-market arbitrage studies</h3>
+          <p class="pitch">Do Polymarket and Kalshi disagree long enough to lock in risk-free profit? Two studies on 2026 election markets — a Peru backtest and a Brazil live recorder — with no real orders ever placed.</p>
+        </header>
+        <div class="chips">
+          <span class="chip">Python</span><span class="chip">httpx</span><span class="chip">pytest</span><span class="chip">launchd</span><span class="chip">stdlib HTTP viewer</span><span class="chip">public market APIs</span>
+        </div>
+        <ul class="bullets">
+          <li><strong>Peru:</strong> forward-only replay over minute-level history; scenarios layer in persistence, volume caps and fees until only the defensible edge remains — real but thin, with fees eating roughly half.</li>
+          <li><strong>Brazil:</strong> a launchd service records top-of-book from both venues every 5 s and paper-trades depth-sized, fee-aware fills; sleep gaps are reported, never interpolated.</li>
+          <li>Each study ships a read-only viewer with replay scrubbers and a written report that is the source of truth for every number.</li>
+        </ul>
+        <div class="meta"><span>Local research repos</span><span>Write-ups available on request</span></div>
+      </div>
+    </article>
+
+  </div>
+</main>
+
+<footer id="contact">
+  <div class="wrap">
+    <span>© <span id="year">2026</span> Gonzalo Estrella · <a href="https://github.com/GEstrellaS" rel="me noopener" target="_blank">GitHub</a> · <a href="mailto:chatomaigs@gmail.com">Email</a></span>
+    <span>Static site, no trackers. Screenshots captured from local builds.</span>
+  </div>
+</footer>
+
+<dialog class="lightbox" aria-label="Screenshot viewer">
+  <div class="frame">
+    <img alt="">
+    <p class="cap"></p>
+  </div>
+  <button class="btn prev" type="button" aria-label="Previous screenshot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg></button>
+  <button class="btn next" type="button" aria-label="Next screenshot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg></button>
+  <button class="close" type="button" aria-label="Close">✕</button>
+</dialog>
+
+<script>
+(function () {
+  // Theme toggle: explicit choice wins, otherwise follow the system.
+  var root = document.documentElement;
+  document.querySelector('.theme-toggle').addEventListener('click', function () {
+    var systemDark = matchMedia('(prefers-color-scheme: dark)').matches;
+    var current = root.dataset.theme || (systemDark ? 'dark' : 'light');
+    var next = current === 'dark' ? 'light' : 'dark';
+    root.dataset.theme = next;
+    localStorage.setItem('theme', next);
+  });
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  // Lightbox with per-card galleries.
+  var dlg = document.querySelector('.lightbox');
+  var img = dlg.querySelector('img'), cap = dlg.querySelector('.cap');
+  var items = [], index = 0;
+  function show(i) {
+    index = (i + items.length) % items.length;
+    var el = items[index];
+    img.src = el.dataset.full; img.alt = el.querySelector('img').alt;
+    cap.textContent = el.dataset.caption || '';
+    dlg.querySelector('.prev').hidden = dlg.querySelector('.next').hidden = items.length < 2;
+  }
+  function open(el) {
+    var gallery = el.closest('[data-gallery]');
+    items = Array.prototype.slice.call(gallery.querySelectorAll('.shot'));
+    show(items.indexOf(el));
+    if (!dlg.open) dlg.showModal();
+  }
+  document.querySelectorAll('.shot').forEach(function (el) {
+    el.addEventListener('click', function () { open(el); });
+    el.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); open(el); } });
+  });
+  dlg.querySelector('.prev').addEventListener('click', function (e) { e.stopPropagation(); show(index - 1); });
+  dlg.querySelector('.next').addEventListener('click', function (e) { e.stopPropagation(); show(index + 1); });
+  dlg.querySelector('.close').addEventListener('click', function () { dlg.close(); });
+  dlg.addEventListener('click', function (e) { if (e.target === dlg || e.target.classList.contains('frame')) dlg.close(); });
+  dlg.addEventListener('keydown', function (e) {
+    if (e.key === 'ArrowLeft') show(index - 1);
+    if (e.key === 'ArrowRight') show(index + 1);
+  });
+  dlg.addEventListener('close', function () { img.removeAttribute('src'); });
+})();
+</script>
+</body>
+</html>
